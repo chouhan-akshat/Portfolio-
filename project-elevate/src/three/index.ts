@@ -1,0 +1,5 @@
+export { ThreeCanvas } from './Canvas'
+export { CanvasRoot } from './CanvasRoot'
+export { SceneWrapper } from './SceneWrapper'
+export { LightingWrapper } from './LightingWrapper'
+export { ObjectWrapper } from './ObjectWrapper'

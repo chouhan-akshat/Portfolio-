@@ -1,0 +1,39 @@
+@layer utilities {
+  .gpu-transform {
+    transform: translateZ(0);
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+
+  .motion-safe {
+    transition-timing-function: var(--ease-out-expo);
+  }
+
+  .perspective-scene {
+    perspective: 1200px;
+    perspective-origin: center;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .mask-reveal-y {
+    clip-path: inset(100% 0 0 0);
+  }
+
+  .mask-reveal-x {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
